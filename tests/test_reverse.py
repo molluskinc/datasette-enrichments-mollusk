@@ -2,7 +2,7 @@
 
 import httpx
 import pytest
-from conftest import cookies, form_errors, post_form, reverse_form, run_job, sql, write
+from conftest import cookies, form_errors, post_form, request, reverse_form, run_job, sql, write
 from mock_mollusk import error_response, rate_limited
 
 SLUG = "mollusk-reverse-geocode"
@@ -22,7 +22,7 @@ def rows(datasette):
 
 @pytest.mark.asyncio
 async def test_form(datasette, api_key):
-    response = await datasette.client.get(f"/-/enrich/data/points/{SLUG}", cookies=cookies(datasette))
+    response = await request(datasette, "get", f"/-/enrich/data/points/{SLUG}", cookies=cookies(datasette))
     assert response.status_code == 200
     for text in [
         'name="latitude_column"',

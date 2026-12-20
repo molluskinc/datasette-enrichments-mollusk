@@ -121,28 +121,46 @@ def cookies(datasette):
     return {"ds_actor": datasette.sign({"a": {"id": "root"}}, "actor")}
 
 
+async def request(datasette, method, url, **kwargs):
+    """A request through Datasette's test client.
+
+    Datasette 0.65 refreshes its in-memory _internal database (shared-cache SQLite) on every request; a request
+    that lands while the enrichment's background job is doing the same can fail at once with "database table is
+    locked: sqlite_master", before any view code runs. When it hits the table JSON request that datasette-enrichments
+    0.5 makes inside its own view, that view fails with KeyError 'filtered_table_rows_count' instead. Retry those
+    few times (nothing was written); any other response is returned. Seen with Python 3.10 only.
+    """
+    transient = ("table is locked", "filtered_table_rows_count")
+    for _ in range(5):
+        response = await getattr(datasette.client, method)(url, **kwargs)
+        if not (response.status_code == 500 and any(t in response.text for t in transient)):
+            return response
+        await asyncio.sleep(0.05)
+    return response
+
+
 async def post_form(datasette, table, slug, data, query=""):
     c = cookies(datasette)
     url = f"/-/enrich/data/{tilde_encode(table)}/{slug}{query}"
-    get = await datasette.client.get(url, cookies=c)
+    get = await request(datasette, "get", url, cookies=c)
     assert get.status_code == 200, get.text[:500]
     token = get.cookies.get("ds_csrftoken")
     if token:
         c["ds_csrftoken"] = token
         data = dict(data, csrftoken=token)
-    return await datasette.client.post(url, cookies=c, data=data)
+    return await request(datasette, "post", url, cookies=c, data=data)
 
 
 async def post_action(datasette, path):
     """POST a job action (pause, resume, cancel) with a CSRF token where this Datasette wants one."""
     c = cookies(datasette)
-    page = await datasette.client.get(path.rsplit("/", 1)[0], cookies=c)
+    page = await request(datasette, "get", path.rsplit("/", 1)[0], cookies=c)
     token = page.cookies.get("ds_csrftoken")
     data = {}
     if token:
         c["ds_csrftoken"] = token
         data["csrftoken"] = token
-    return await datasette.client.post(path, cookies=c, data=data)
+    return await request(datasette, "post", path, cookies=c, data=data)
 
 
 async def run_job(datasette, table, slug, data, query=""):

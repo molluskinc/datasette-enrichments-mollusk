@@ -12,6 +12,7 @@ from conftest import (
     make_datasette,
     post_action,
     post_form,
+    request,
     run_job,
     sql,
     wait,
@@ -38,10 +39,10 @@ def by_id(datasette, table="places"):
 
 @pytest.mark.asyncio
 async def test_registered_and_form(datasette, api_key):
-    response = await datasette.client.get("/-/enrich/data/places", cookies=cookies(datasette))
+    response = await request(datasette, "get", "/-/enrich/data/places", cookies=cookies(datasette))
     assert "Mollusk geocoding" in response.text
     assert "Mollusk reverse geocoding" in response.text
-    form = await datasette.client.get(f"/-/enrich/data/places/{SLUG}", cookies=cookies(datasette))
+    form = await request(datasette, "get", f"/-/enrich/data/places/{SLUG}", cookies=cookies(datasette))
     assert form.status_code == 200
     for text in [
         'name="address_column"',
@@ -59,14 +60,14 @@ async def test_registered_and_form(datasette, api_key):
 @pytest.mark.asyncio
 async def test_table_action_link(datasette, api_key):
     # The UI path in the README starts from the table's actions menu.
-    page = await datasette.client.get("/data/places", cookies=cookies(datasette))
+    page = await request(datasette, "get", "/data/places", cookies=cookies(datasette))
     assert "Enrich selected data" in page.text
     assert "/-/enrich/data/places" in page.text
 
 
 @pytest.mark.asyncio
 async def test_permission_required(datasette, api_key):
-    response = await datasette.client.get(f"/-/enrich/data/places/{SLUG}")
+    response = await request(datasette, "get", f"/-/enrich/data/places/{SLUG}")
     assert response.status_code == 403
 
 
@@ -492,7 +493,7 @@ async def test_secret_entered_in_form_is_never_stored(datasette, mock_api):
     secret = "mgk_test_STASHED_SECRET_VALUE_123"
     mock_api.key = secret
     add_places(datasette, ["1 A St", "2 ITEMERR St"])
-    form_page = await datasette.client.get(f"/-/enrich/data/places/{SLUG}", cookies=cookies(datasette))
+    form_page = await request(datasette, "get", f"/-/enrich/data/places/{SLUG}", cookies=cookies(datasette))
     assert 'name="enrichment_secret"' in form_page.text
     assert "https://geocoder.mollusk.io/dashboard" in form_page.text
     job = await run_job(datasette, "places", SLUG, forward_form(enrichment_secret=secret))
@@ -502,7 +503,7 @@ async def test_secret_entered_in_form_is_never_stored(datasette, mock_api):
     dump = "\n".join(conn.iterdump())
     conn.close()
     assert secret not in dump
-    page = await datasette.client.get(f"/-/enrich/data/-/jobs/{job['id']}", cookies=cookies(datasette))
+    page = await request(datasette, "get", f"/-/enrich/data/-/jobs/{job['id']}", cookies=cookies(datasette))
     assert secret not in page.text
     assert FAKE_KEY not in dump
 

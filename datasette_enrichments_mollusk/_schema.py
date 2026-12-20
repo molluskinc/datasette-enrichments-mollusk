@@ -103,13 +103,18 @@ def table_info(conn: sqlite3.Connection, table: str) -> TableInfo:
 
 def probe_writable(conn: sqlite3.Connection) -> Optional[str]:
     """Try a write that is rolled back. Returns an error message if the database cannot be written."""
+
+    def run(statement: str) -> None:
+        # Close each cursor at once: an open statement would block rolling back the schema change.
+        conn.execute(statement).close()
+
     try:
-        conn.execute("savepoint mollusk_probe")
+        run("savepoint mollusk_probe")
         try:
-            conn.execute("create table main._enrichment_mollusk_probe (x)")
+            run("create table main._enrichment_mollusk_probe (x)")
         finally:
-            conn.execute("rollback to savepoint mollusk_probe")
-            conn.execute("release savepoint mollusk_probe")
+            run("rollback to savepoint mollusk_probe")
+            run("release savepoint mollusk_probe")
     except sqlite3.Error as ex:
         return f"This database cannot be written to ({type(ex).__name__})."
     return None
