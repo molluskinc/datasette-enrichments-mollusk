@@ -8,8 +8,8 @@
     "sample": {
       "description": "Writable copy to enrich. facilities has addresses and no coordinates; facility_points has coordinates only (the reverse geocoding demo)."
     },
-    "sample-geocoded-MOCK": {
-      "description": "MOCK DATA: enriched by the plugin against a MOCK Mollusk API, not by Mollusk Geocoder. latitude/longitude are the USGS source points echoed by the mock; every mollusk_* value is made up. See the about_this_file table."
+    "sample-geocoded": {
+      "description": "Real Mollusk Geocoder results: both enrichments of this plugin (0.1.0) run on a copy of sample.db against the live Mollusk API on 2026-12-20 (data release 2026m13f). See the about_this_file table."
     }
   }
 }

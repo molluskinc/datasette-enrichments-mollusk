@@ -1,5 +1,10 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-20)
 
 - First release: forward (`mollusk-geocode`) and reverse (`mollusk-reverse-geocode`) enrichments.
+- The enrichments are registered whatever is imported first. Importing `datasette_enrichments_mollusk` before
+  Datasette had loaded its plugins left them unregistered; the Datasette entry point is now
+  `datasette_enrichments_mollusk._hooks`.
+- `samples/sample-geocoded.db`: real results of both enrichments on the sample database, made against the live API,
+  replacing the mock copy.

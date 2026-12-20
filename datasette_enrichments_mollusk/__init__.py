@@ -12,7 +12,6 @@ from typing import TYPE_CHECKING, Any, Dict, List, Optional, Sequence, Tuple
 from urllib.parse import urlsplit
 
 import httpx
-from datasette import hookimpl
 from datasette_enrichments import Enrichment, SecretError
 from datasette_secrets import Secret
 from markupsafe import Markup
@@ -69,11 +68,6 @@ OVERWRITE_CHOICES_TAIL = [
 
 # The forward API refuses text over 512 bytes as BAD_ADDRESS and counts it; we answer that ourselves.
 MAX_INPUT_BYTES = 512
-
-
-@hookimpl
-def register_enrichments(datasette):
-    return [MolluskGeocodeEnrichment(), MolluskReverseGeocodeEnrichment()]
 
 
 def _now() -> str:

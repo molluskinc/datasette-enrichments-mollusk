@@ -38,7 +38,7 @@ dependencies = [
 test = ["pytest>=7", "pytest-asyncio>=0.23", "ruff>=0.6"]
 
 [project.entry-points.datasette]
-enrichments_mollusk = "datasette_enrichments_mollusk"
+enrichments_mollusk = "datasette_enrichments_mollusk._hooks"
 
 [project.urls]
 Homepage = "https://geocoder.mollusk.io"

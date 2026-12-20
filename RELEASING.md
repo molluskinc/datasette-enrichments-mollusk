@@ -1,7 +1,7 @@
 # Releasing
 
 Releases go to PyPI from GitHub Actions (`.github/workflows/release.yml`) with Trusted Publishing: PyPI trusts this
-repository's workflow through OIDC, so there is no API token or secret anywhere. Nothing has been published yet.
+repository's workflow through OIDC, so there is no API token or secret anywhere. The pending publisher was added and 0.1.0 is the first release.
 
 ## One-time setup (owner)
 
@@ -23,10 +23,6 @@ repository's workflow through OIDC, so there is no API token or secret anywhere.
 
 3. Make the repository public before the first release: the PyPI page links to it (Source, Changelog, Issues),
    and `datasette install` users will look there. Those links do not open for others while it is private.
-
-4. Before the first release, replace `samples/sample-geocoded-MOCK.db` with a copy geocoded with a real key and
-   take the README screenshots (see "Still to do with a real key" in README.md). Not needed for PyPI itself:
-   the samples are not in the package.
 
 ## Each release
 

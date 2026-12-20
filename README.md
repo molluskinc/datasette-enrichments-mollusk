@@ -13,8 +13,6 @@ batch at a time, and write the results back into new columns of the same table.
 
 ## Installation
 
-> Status: 0.1.0, not yet published to PyPI. Until it is, install from a checkout: `datasette install -e .`
-
 ```bash
 datasette install datasette-enrichments-mollusk
 # Optional: draws the geocoded rows on a map
@@ -74,8 +72,9 @@ latitude and longitude columns are picked for you.
 To enrich only some rows, filter the table first (for example `?kind=School`): the enrichment runs on the rows
 the filter selects. A row page's **Enrich this row** action runs it on a single row.
 
-`samples/sample-geocoded-MOCK.db` shows the result without a key. **It is mock data**: see
-[Sample data](#sample-data).
+`samples/sample-geocoded.db` shows the result without a key: the same two tables after both enrichments ran on
+them against the live Mollusk API. Open it with `datasette samples/sample-geocoded.db -m samples/metadata.json`
+(see [Sample data](#sample-data)).
 
 ## Permissions
 
@@ -207,17 +206,16 @@ CI runs the full test suite on every push against:
   `sample.db` is built by `samples/build_sample_db.py` and has two tables: `facilities` (addresses, no
   coordinates) and `facility_points` (the USGS points of the same facilities, coordinates only, for reverse
   geocoding).
-- `samples/sample-geocoded-MOCK.db`: **MOCK DATA, not Mollusk results.** `samples/make_mock_geocoded.py` ran both
-  enrichments on a copy of `sample.db` through Datasette against a mock of the Mollusk API (`tests/mock_mollusk.py`).
-  The mock answers each address with the facility's USGS source point and a made-up `... (MOCK)` normalized
-  address, and each point with a made-up address. It shows which columns the plugin writes and draws a map with
-  datasette-cluster-map; it says nothing about Mollusk's accuracy. Its `about_this_file` table says the same.
+- `samples/sample-geocoded.db`: real Mollusk Geocoder results. This plugin (0.1.0) ran both enrichments on a copy
+  of `sample.db` through Datasette against the live Mollusk API on **2026-12-20** (Mollusk data release
+  `2026m13f`), with the parcel id column turned on for geocoding. Nothing in it was edited by hand. The input is
+  the USGS public-domain data above.
+  - `facilities` (geocoding): 198 of 200 `matched` (135 `rooftop`, 42 `address_point`, 13 `range`, 4 `parcel`,
+    1 `street`, 2 `zip`, 1 `city`), 1 `ambiguous`, 1 `invalid_input`; 178 rows have a `mollusk_parcel_id`.
+  - `facility_points` (reverse geocoding of the USGS points): 198 of 200 `matched`, 2 `no_match`; the nearest
+    address is a median 10 m from the point.
 
-### Still to do with a real key
-
-- Replace `sample-geocoded-MOCK.db` with `sample-geocoded.db` made by running both enrichments on `sample.db` with a
-  live key (the UI path above), and drop the mock notice.
-- Screenshots of the UI path above (form, progress, the cluster map) for this README.
+  Its `about_this_file` table says how it was made. With datasette-cluster-map installed, its tables draw a map.
 
 ## Development
 
