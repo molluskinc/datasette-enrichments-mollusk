@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly, so a new Datasette or datasette-enrichments prerelease that breaks the plugin shows up.
+    - cron: "17 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ruff
+      - run: ruff check .
+      - run: ruff format --check .
+
+  test-stable:
+    name: test (stable, Python ${{ matrix.python-version }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+    env:
+      # Mocked HTTP only; make sure no real key can leak in.
+      DATASETTE_SECRETS_MOLLUSK_API_KEY: ""
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e '.[test]'
+      - name: Versions under test
+        run: pip list 2>/dev/null | grep -iE '^(datasette|datasette-enrichments|datasette-secrets|httpx|wtforms) '
+      - run: pytest
+
+  test-prerelease:
+    name: test (latest prereleases, Python ${{ matrix.python-version }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    env:
+      DATASETTE_SECRETS_MOLLUSK_API_KEY: ""
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e '.[test]'
+      - name: Upgrade Datasette, datasette-enrichments and datasette-secrets to their latest prereleases
+        run: pip install --pre --upgrade datasette datasette-enrichments datasette-secrets
+      - name: Versions under test
+        run: pip list 2>/dev/null | grep -iE '^(datasette|datasette-enrichments|datasette-secrets|httpx|wtforms) '
+      - run: pytest
+
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build twine
+      - run: python -m build
+      - run: twine check --strict dist/*
+      - name: The wheel installs and Datasette loads it
+        run: |
+          pip install dist/*.whl
+          datasette plugins | grep -q '"datasette-enrichments-mollusk"'

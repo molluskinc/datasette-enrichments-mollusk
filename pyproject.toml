@@ -1,0 +1,71 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "datasette-enrichments-mollusk"
+dynamic = ["version"]
+description = "Datasette enrichments that geocode and reverse geocode US addresses with Mollusk Geocoder."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Mollusk, Inc." }]
+keywords = ["datasette", "datasette-plugin", "enrichments", "geocoding", "reverse-geocoding", "addresses", "mollusk"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Framework :: Datasette",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = [
+  "datasette",
+  "datasette-enrichments>=0.5.1",
+  "datasette-secrets>=0.2",
+  "httpx>=0.24,<1",
+  "WTForms>=3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "pytest-asyncio>=0.23", "ruff>=0.6"]
+
+[project.entry-points.datasette]
+enrichments_mollusk = "datasette_enrichments_mollusk"
+
+[project.urls]
+Homepage = "https://geocoder.mollusk.io"
+Documentation = "https://github.com/molluskinc/datasette-enrichments-mollusk#readme"
+Source = "https://github.com/molluskinc/datasette-enrichments-mollusk"
+Changelog = "https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/CHANGELOG.md"
+Issues = "https://github.com/molluskinc/datasette-enrichments-mollusk/issues"
+
+[tool.hatch.version]
+path = "datasette_enrichments_mollusk/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["datasette_enrichments_mollusk"]
+
+[tool.hatch.build.targets.sdist]
+include = ["datasette_enrichments_mollusk", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B008", "UP007", "UP045", "UP006", "UP035"]

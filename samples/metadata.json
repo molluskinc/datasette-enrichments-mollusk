@@ -1,0 +1,15 @@
+{
+  "title": "datasette-enrichments-mollusk samples",
+  "description": "200 public facilities in Ohio (schools, post offices, city/town halls) to try Mollusk geocoding on.",
+  "license": "Public domain (U.S. Government work)",
+  "source": "USGS The National Map: National Structures Dataset, fetched 2026-12-20",
+  "source_url": "https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer",
+  "databases": {
+    "sample": {
+      "description": "Writable copy to enrich. facilities has addresses and no coordinates; facility_points has coordinates only (the reverse geocoding demo)."
+    },
+    "sample-geocoded-MOCK": {
+      "description": "MOCK DATA: enriched by the plugin against a MOCK Mollusk API, not by Mollusk Geocoder. latitude/longitude are the USGS source points echoed by the mock; every mollusk_* value is made up. See the about_this_file table."
+    }
+  }
+}

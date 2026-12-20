@@ -1,0 +1,202 @@
+# USGS National Structures Dataset (public domain), fetched 2026-12-20 from https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer
+usgs_id,name,kind,address,city,state,zip,usgs_latitude,usgs_longitude
+007204b6-35eb-49dd-852a-66890700ca82,South Range Middle School,School,11300 Columbiana - Canfield Road Suite M,Canfield,OH,44406,40.954371,-80.743528
+0079b96e-7997-47af-a261-3f8f8f995aa7,Invictus High School Downtown,School,3122 Euclid Avenue,Cleveland,OH,44115,41.502316,-81.665869
+031e0b4c-1134-4dab-81e9-493b4931dffb,Focus Learning Academy of Central Columbus,School,2775 Cleveland Avenue,Columbus,OH,43224,40.024246,-82.96516
+05998baa-3e83-45d9-a81d-2693cc6e5ecd,The Shepard School by Eagle Community Schools of Ohio,School,873 Walcutt Avenue,Columbus,OH,43219,39.986662,-82.944325
+07171a16-2516-496c-9089-3b3f2f8dccfe,Miami Valley Academies,School,5656 North Springboro Pike,Dayton,OH,45449,39.676687,-84.220137
+0b005050-3fcc-4f35-b51f-4be175b54ab9,Deborah S Delisle Eductional Options Center,School,14780 Superior Road,Cleveland Heights,OH,44118,41.504014,-81.555133
+0ceef96b-ffe9-4bfe-be74-30cda36413bf,The Dayton School,School,3237 West Siebenthaler Avenue,Dayton,OH,45406,39.799541,-84.238924
+0dabfb22-498d-4f71-9d41-ffcf1c216982,Finneytown Secondary Campus,School,8916 Fontainebleau Terrace,Cincinnati,OH,45231,39.230513,-84.516419
+1042498d-55cd-4e2b-bf4a-366abfa68f60,Notre Dame Elementary School,School,1401 Gallia Street,Portsmouth,OH,45662,38.736489,-82.986364
+13ece9e9-4753-4dc7-8473-3bc52bab3a04,Lorain Preparatory Academy,School,4119 Leavitt Road,Lorain,OH,44053,41.445511,-82.1623
+14b9bc04-b1a3-41dd-bd41-323a1e7be287,Maumee Valley Country Day School,School,1715 South Reynolds Road,Toledo,OH,43614,41.607266,-83.661802
+15ab1eb9-667e-4e90-b6ee-37a6f94acfc6,Bridge Gate Community School,School,4060 Sullivant Avenue,Columbus,OH,43228,39.942866,-83.106966
+1713e2b2-2bb9-4576-b952-534f9d9e10d4,STEAM Academy of Warren,School,261 Elm Road Northeast,Warren,OH,44483,41.238631,-80.81181
+19268597-7a03-4b0f-a19f-c1ef10abdeb5,Niles Preparatory Academy,School,45 South Chestnut Avenue,Niles,OH,44446,41.179558,-80.767644
+1b20d875-d75c-4379-882d-d3a2aec7e3e4,Focus North High School,School,4807 Evanswood Drive,Columbus,OH,43229,40.064604,-82.994828
+1b73a827-3c7c-4130-872c-92556bb22a02,Norwalk Catholic Elementary School,School,31 Milan Avenue,Norwalk,OH,44857,41.245361,-82.611892
+1c22da97-2c80-4e70-8428-79f7bb704a54,River Valley High School,School,8785 State Route 160,Bidwell,OH,45614,38.918446,-82.289112
+1e561d7f-d55b-473d-8059-aa3dfb9a6b08,Reading High School,School,810 East Columbia Avenue,Reading,OH,45215,39.220783,-84.426707
+206f7bc2-b3e0-42ae-b7a6-bd3a77d1c313,Alexander Junior High / Senior High School,School,6125 School Road,Albany,OH,45710,39.225966,-82.206691
+218a56b8-d550-4be3-93eb-1a1ac6ce9140,Elm Street Elementary School,School,585 Elm Street,Painesville,OH,44077,41.737416,-81.244254
+2346b09d-bfc2-48ab-8f3c-db9761213bb1,Randall Park High School,School,4836 Northfield Road,North Randall,OH,44128,41.429045,-81.526962
+255995e2-fa85-4a73-82bb-585b34bbaa3b,Stepstone Academy,School,3328 Carnegie Avenue,Cleveland,OH,44115,41.499843,-81.66351
+257179d4-123d-4c6f-bc6f-e8dfe3d459e3,Alexandria Montessori School,School,175 East Franklin Street,Centerville,OH,45459,39.629028,-84.152639
+2735850f-cf6e-4b8a-a71a-0a4902776f62,Johnstown - Monroe High School,School,445 South Main Street,Johnstown,OH,43031,40.14451,-82.680385
+2b3ac31d-d5ec-4bd2-9a6b-5e2afd1ae392,Mechanicsburg Middle School,School,60 High Street,Mechanicsburg,OH,43044,40.077098,-83.559228
+2c0192d2-7764-4dd5-8c31-1f548ff1dd0a,Summit Academy Transition High School - Dayton,School,251 Erdiel Drive,Dayton,OH,45415,39.816193,-84.232793
+2f6a5d8c-2cc2-483a-af7e-72aeabb7fd7b,Williamsburg Middle School,School,500 South 5th Street,Williamsburg,OH,45176,39.051457,-84.066018
+3205b494-b6ac-4f17-b75c-591a88edcd2a,Dale - Roy School,School,1256 Center Street,Ashland,OH,44805,40.856985,-82.311549
+33939555-5461-482f-af87-c20c4fd76a3c,St Joseph Montessori School,School,933 Hamlet Street,Columbus,OH,43201,39.981759,-83.000347
+368faa9c-7fee-4516-b149-de915152af31,Licking Heights High School,School,4101 Summit Road,Pataskala,OH,43062,40.028345,-82.745663
+3b4a663e-2fd4-4f7b-8663-1de06c05c519,Youngstown Preparatory Academy,School,810 Oak Street,Youngstown,OH,44506,41.101206,-80.634634
+3d9b1d03-1f5c-4f89-8cbf-3983c85661be,Franklin Monroe High School,School,8591 Oakes Road,Arcanum,OH,45304,39.983384,-84.482007
+3eb8d67b-fc3b-40e2-86e6-00be97a7aec2,Zenith Academy West,School,3385 South Boulevard,Columbus,OH,43204,39.955191,-83.091194
+42fce3b2-0400-4835-9b2e-b16fe8119d3b,Alliance Early Learning School,School,285 West Oxford Street,Alliance,OH,44601,40.91779,-81.111047
+45206d82-c19c-43b1-8e3b-b4aec5d7b239,Buckeye Community School - Marion,School,366 West Center Street,Marion,OH,43302,40.589176,-83.13599
+47fa8797-4f6c-426a-b6ed-502459c77f75,Crestline High School,School,435 Oldfield Road,Crestline,OH,44827,40.800225,-82.744275
+4908a47a-1621-4649-8d65-cb84d3efc2bf,Rossford Elementary School,School,28500 Lime City Road,Rossford,OH,43551,41.56572,-83.565532
+4b16ad09-707d-435b-8a76-906beb171d12,East Elementary School,School,936 North 5th Street,Steubenville,OH,43952,40.371817,-80.610245
+4b68c82c-1de9-49bf-b7a0-c4fff8b6aff7,Shawnee Middle School,School,1675 East Possum Road,Springfield,OH,45502,39.869913,-83.781018
+4c7ec5ce-7852-4df0-8857-dc744e76ae2d,Crestline Elementary School,School,435 Oldfield Road,Crestline,OH,44827,40.799687,-82.743756
+4fa84925-f928-4d57-b525-34f8f7e6680a,Cincinnati Technology Academy,School,3800 Glenway Avenue,Cincinnati,OH,45205,39.114634,-84.576124
+51236d4a-de8d-4f46-bd16-79a7ef38484e,Old Brook High School - Main Campus,School,4877 Pearl Road,Cleveland,OH,44109,41.42488,-81.720462
+52165fe1-78b3-4cae-bfe1-b304e70cd2a9,Fairfield Compass Elementary School,School,8801 Holden Boulevard,Fairfield,OH,45014,39.335236,-84.514745
+545da590-c158-484a-bc04-2e562a235ab8,Finneytown Elementary School,School,8850 Winton Road,Cincinnati,OH,45231,39.22732,-84.511803
+56bb9ceb-ad98-4e3b-b39b-458244d74503,STEAM Academy of Warrensville Heights,School,4700 Richmond Road Suite 300,Warrensville Heights,OH,44128,41.432164,-81.498598
+582220ec-0d49-4c03-8e5e-cc48657e12d8,Bowling Green Upper Christian Academy,School,17360 North Dixie Highway,Bowling Green,OH,43402,41.405668,-83.649687
+598bb4e2-1676-4be3-bef3-b19a0e45ad93,Akron Preparatory School,School,1200 East Market Street,Akron,OH,44316,41.06535,-81.483669
+5b6ff991-4a2f-4080-8f69-1ce6a5e10f9c,Mason Run High School,School,923 South James Road,Columbus,OH,43227,39.952161,-82.915928
+5c9f2111-35a2-46a8-84e5-b605578b5d42,Summit Academy Secondary School Akron,School,464 South Hawkins Avenue,Akron,OH,44320,41.096838,-81.570057
+5cd474f2-b019-440d-9ac1-5d765511163b,Columbus Collegiate Academy,School,1469 East Main Street,Columbus,OH,43205,39.956757,-82.9595
+5eeeeae4-4e4c-4f99-8a5c-9386dbc5f20a,Westwood Preparatory Academy,School,1183 Essex Avenue,Columbus,OH,43201,39.988625,-82.988546
+622b6d0a-d9a8-42c8-8da0-924eab6014a1,Zenith High School,School,4605 Hilton Corporate Drive,Columbus,OH,43232,39.934482,-82.872034
+633cd9a4-b0fa-425d-9823-16b913386516,Frederick Douglass High School,School,3167 Fulton Road,Cleveland,OH,44109,41.468148,-81.70724
+64a71c3e-b5f5-4853-a386-95a02c8dacf2,Dalton Elementary School,School,250 North Church Street,Dalton,OH,44618,40.804142,-81.69817
+653852bd-91de-4325-8ac4-43be04403763,South Columbus Preparatory Academy at German Village,School,387 East Beck Street,Columbus,OH,43206,39.950255,-82.987658
+663db943-c53f-40d3-8a66-81e7e7678bdd,Trebein Elementary School,School,1728 Dayton Xenia Road,Xenia,OH,45385,39.713169,-84.00047
+69669b5b-9760-45e5-94fc-651e9f107af8,Thurgood Marshall STEM High School,School,4447 Hoover Avenue,Dayton,OH,45417,39.762835,-84.261034
+6a8687b1-d9d4-410c-8be6-8325bb70d558,Columbus Gifted Academy,School,100 4th Avenue,Columbus,OH,43201,39.986057,-83.007801
+6c579f2f-6f0e-4984-9ebd-575b5e66d41b,Oak Hill Middle School,School,5063 State Route 93,Oak Hill,OH,45656,38.907112,-82.570558
+6de40c08-392d-4906-a89d-e122ce194278,The Dayton Regional STEM School,School,1724 Woodman Drive,Kettering,OH,45420,39.726761,-84.120259
+6f024be1-9f29-4b34-9554-8e7e5326baf6,Columbus Downtown High School,School,364 South Fourth Street,Columbus,OH,43215,39.955132,-82.994031
+6ff9f98f-77cc-43ed-bd6a-7346d1e1415a,Performance Academy Eastland,School,2220 South Hamilton Road,Columbus,OH,43232,39.929908,-82.877961
+703612aa-aa37-40e2-bc27-5fe86420e870,Otsego Junior High School,School,18505 Tontogany Creek Road,Bowling Green,OH,43402,41.422931,-83.743416
+721a2024-67fc-4d84-a851-4180216241d3,Greenville Middle School,School,1111 North Ohio Street,Greenville,OH,45331,40.114982,-84.615781
+73cb9ddf-9439-4262-bfbc-d3780563abb4,Reagan Elementary School,School,850 Jackson Drive,Ashland,OH,44805,40.86411,-82.299854
+7613c539-5c01-42ac-ac11-12256ca901d7,Burroughs Elementary School,School,551 South Richardson Avenue,Columbus,OH,43204,39.943955,-83.067745
+76d28010-f8ab-44d1-92ef-5fbd0d5fecb4,Winton Woods Intermediate School South Campus,School,147 Farragut Road,Cincinnati,OH,45218,39.265954,-84.516251
+797f314e-1fc1-4603-a983-e3d6f1b95a2d,Summit Academy Community School for Alternative Learners - Xenia,School,1694 Pawnee Drive,Xenia,OH,45385,39.675152,-83.959309
+7b10aed7-50dc-4205-971a-76cec9fb7cbf,Horizon Science Academy Columbus Primarymary,School,2899 Morse Road,Columbus,OH,43231,40.058162,-82.942407
+7e44d73a-cad2-4f7c-a7e6-b2e42f767c37,Lake Erie International High School,School,11728 Detroit Avenue,Lakewood,OH,44107,41.483752,-81.768265
+7f44f792-f9c2-4911-9bc5-81789afd23ad,SunBridge Schools,School,2729 124th Street,Toledo,OH,43611,41.716931,-83.48063
+812f94cf-1860-4019-b2f8-4deb9ff80f30,Health Sciences and Human Services STEM Academy,School,6699 East Livingston Avenue,Reynoldsburg,OH,43068,39.94201,-82.81626
+831eae28-81c9-4024-9d80-6dcc672cf63c,South Bloomfield Elementary School,School,194 Dowler Drive,South Bloomfield,OH,43103,39.709069,-82.994938
+86619c66-6d29-4390-8939-5922899ee3b5,Townsend North Community School,School,207 Lowell Street,Castalia,OH,44824,41.400253,-82.801194
+87ea25e6-9f14-4b90-9846-83d66747d681,Road to Success High School,School,1634 Minnesota Avenue,Columbus,OH,43211,40.020224,-82.967174
+897fc88f-3626-47b0-85a2-6778bb21ce3a,Oakwood Middle School,School,2300 Schneider Street Northeast,Canton,OH,44721,40.865386,-81.341822
+8cd28c15-9af5-4842-98a4-2dfe12133cf7,Oakstone Community School,School,2655 Oakstone Drive,Columbus,OH,43231,40.097861,-82.945663
+8dbab2fa-bd92-42cc-9828-0b18b8f47eaa,Dayton Business Technology High School,School,348 West 1st Street,Dayton,OH,45402,39.76115,-84.198555
+8f3c9b33-80e3-4efe-b342-fd7bfa9a8ff8,Brookside Intermediate School,School,1812 Harris Road,Sheffield Village,OH,44054,41.467203,-82.096121
+8f7fc083-1a97-4356-b993-40a60458fbab,Imagine Academy at Sullivant,School,3435 Sullivant Avenue,Columbus,OH,43204,39.942079,-83.090553
+0277db96-0f77-4c58-9c66-605c0bdb1a6e,Fort Recovery Post Office,Post Office,206 Saint Clair Street,Fort Recovery,OH,45846,40.414612,-84.778198
+0570ccf0-d375-4be7-b3a3-914df9b0ab76,Hannibal Post Office,Post Office,32758 Boston Hill Road,Hannibal,OH,43931,39.663944,-80.870399
+0692aa71-10e5-4a9d-9b27-7c47bc0b197f,Hockingport Post Office,Post Office,699 State Highway 124,Hockingport,OH,45739,39.190796,-81.745285
+06ade7e2-d36b-4f45-8acf-9df2e2e25475,Maximo Post Office,Post Office,6995 Oakhill Avenue Northeast,Maximo,OH,44650,40.872875,-81.172287
+0c9b6ad8-4fee-4d22-b37e-1b0e3aa71192,Rocky Ridge Post Office,Post Office,14800 West 3rd Street,Rocky Ridge,OH,43458,41.530811,-83.217834
+0d84747f-bfac-4445-8e15-385306cdba59,Eastland Post Office,Post Office,2601 Courtright Road,Columbus,OH,43232,39.918987,-82.897316
+164bb00b-80b7-47c1-8e3e-9f5d25999d3e,AMC Dayton Post Office,Post Office,2275 D Street,Dayton,OH,45433,39.790642,-84.096916
+1b8c63a3-a1ea-499f-9225-79aa4574cd90,Maynard Post Office,Post Office,71480 Hall Street,Maynard,OH,43937,40.122234,-80.876785
+1b9b3a06-5f15-4593-8994-b0044b61f4e9,Cloverdale Post Office,Post Office,117 Mahoning Street,Cloverdale,OH,45827,41.020855,-84.304138
+1e231575-8177-4880-a9d5-33f7b8b466b6,Glencoe Post Office,Post Office,50073 1st Street,Glencoe,OH,43928,40.00753,-80.889458
+20585d8f-98ad-4bb0-8916-12f0464ecbec,Thurman Post Office,Post Office,315 State Highway 279,Thurman,OH,45685,38.897079,-82.443924
+2309db52-96fa-42b7-9755-83177632780c,Middleport Post Office,Post Office,320 Mill Street,Middleport,OH,45760,39.002567,-82.050697
+2615c350-f4b3-4775-a54b-918acd7cd3ec,Bolivar Post Office,Post Office,164 Canal Street Southeast,Bolivar,OH,44612,40.648726,-81.451829
+2938f3d7-65f4-4d82-90bc-ace2194ca7a3,Aurora Post Office,Post Office,400 Aurora Commons Circle,Aurora,OH,44202,41.314651,-81.355942
+2d7c65d4-a088-4ba4-92d8-7019a9ef16f5,Kirkersville Post Office,Post Office,145 West Main Street,Kirkersville,OH,43033,39.958721,-82.601585
+31c913eb-91ab-47b9-95ca-8577794afc95,Rudolph Post Office,Post Office,14018 Mermill Road,Rudolph,OH,43462,41.297953,-83.669806
+338e5630-e947-4847-8064-cd5720f2e5f6,Wilkesville Post Office,Post Office,154 Main Street,Wilkesville,OH,45695,39.075462,-82.32798
+341c993f-b9ea-45d4-ba10-68e303475096,Fairview Park Post Office,Post Office,22350 Brookpark Road,Cleveland,OH,44126,41.422043,-81.866714
+37aef327-0f64-4eda-90d0-cf1a3f56d772,Unionville Post Office,Post Office,6887 South Ridge Road,Unionville,OH,44088,41.780499,-81.002373
+3bfdf5c3-cbf1-4574-a21d-53ac6911a6ea,Hopedale Post Office,Post Office,16 Miller Station Road,Hopedale,OH,43976,40.326191,-80.901352
+4311ec4f-00b1-4e2b-9f49-d926f1c022d2,Gypsum Post Office,Post Office,2 Mackey Lane,Gypsum,OH,43433,41.505405,-82.871696
+46c6fa0e-4846-44d6-8311-1ccec6ac5f2d,Murray Post Office,Post Office,5545 Murray Avenue,Cincinnati,OH,45277,39.148045,-84.400475
+49818fdd-2e07-4347-9c97-060bd8f303d6,Fresno Post Office,Post Office,54259 Township Road 172,Fresno,OH,43824,40.330086,-81.737671
+49d7ac97-72fa-4458-b2a4-618020028e74,Northeast Waterworks Post Office,Post Office,1930 Spangler Road Northeast,Canton,OH,44705,40.828133,-81.349121
+4c1de51e-b99e-41b8-8a08-70eecc9b95b4,Ludlow Falls Post Office,Post Office,110 Covington Avenue,Ludlow Falls,OH,45339,39.998646,-84.338486
+4d13cbb6-120a-4a44-8ed0-43b2e4d807bf,West Millgrove Post Office,Post Office,6491 Main Street,West Millgrove,OH,43467,41.245304,-83.492081
+52e87c5d-9539-4e2b-917c-b2949f107482,Waynesville Post Office,Post Office,235 Miami Street,Waynesville,OH,45068,39.529804,-84.08744
+5581f341-1eff-4a6d-b73b-24ff520087d2,Derwent Post Office,Post Office,10936 Clay Pike Road,Derwent,OH,43733,39.921646,-81.541039
+58c9cf47-e6ab-47a0-b8da-812fbe9fc97e,Spencerville Post Office,Post Office,121 South Broadway Street,Spencerville,OH,45887,40.706702,-84.354214
+5b6681f5-22c6-4ba4-9fb3-f53876295eb2,Kettlersville Post Office,Post Office,16620 Kettlersville Road,Kettlersville,OH,45336,40.440701,-84.264214
+5db99da2-45b2-4512-bd06-6af9ffc564e9,Gambier Post Office,Post Office,107 Chase Street,Gambier,OH,43022,40.377048,-82.397469
+6169ed09-43fb-4432-9504-b066345c8203,Kimbolton Post Office,Post Office,114 South Main Street,Kimbolton,OH,43749,40.149925,-81.572762
+635bd1ab-3d4d-4d08-ae72-5d07135ef058,Wright Patt Carrier Annex Post Office,Post Office,5237 Cooper Street,Dayton,OH,45433,39.814469,-84.033596
+67dc8de6-8523-48da-b088-3d3d681f663b,Mechanicsburg Post Office,Post Office,40 South Main Street,Mechanicsburg,OH,43044,40.071323,-83.55484
+6f65f686-336a-4dd4-8aec-413b5f9f2e98,German Village Annex Post Office,Post Office,1612 Lockbourne Road,Columbus,OH,43207,39.932644,-82.963524
+75abf760-2849-4b5d-a0a9-73a8977aa792,Hanoverton Post Office,Post Office,29959 Market Street,Hanoverton,OH,44423,40.751846,-80.937523
+79601676-cc47-405e-8616-d0927a555eb6,Kidron Post Office,Post Office,4698 Kidron Road,Kidron,OH,44636,40.742615,-81.744843
+7b4fb3d9-b2b1-4579-867f-07b3b3a32145,Sardinia Post Office,Post Office,104 Broad Street,Sardinia,OH,45171,39.008269,-83.808986
+807d72d3-9e63-447f-9ac7-a1cc65ca5cff,Milledgeville Post Office,Post Office,8118 Church Street,Milledgeville,OH,43142,39.591281,-83.587941
+80971ed0-456c-4c19-853c-18a960542f72,Moxahala Post Office,Post Office,3310 State Highway 13 Southeast,Moxahala,OH,43761,39.661865,-82.134842
+822a45ba-daa4-4824-a10c-49b12c7dfc6b,Aberdeen Post Office,Post Office,720 US Highway 52,Aberdeen,OH,45101,38.655186,-83.760056
+8564ebe2-f459-4143-aa6f-89db9de6689c,Maineville Post Office,Post Office,7878 South State Highway 48,Maineville,OH,45039,39.319977,-84.220055
+87ef954d-1063-4140-b188-3c1a20eb303f,Geneva Post Office,Post Office,1041 South Broadway,Geneva,OH,44041,41.791561,-80.946693
+8ab7f9db-37e6-491f-97a9-77559335cf24,Caldwell Post Office,Post Office,601 West Street,Caldwell,OH,43724,39.748787,-81.516922
+8fa7ad6b-aa85-495b-bba4-95a4b6d2671d,Fredericksburg Post Office,Post Office,147 Water Street,Fredericksburg,OH,44627,40.6758,-81.870865
+92c7dbb1-f24d-40cc-b0a5-e87c3497331b,Marshallville Post Office,Post Office,3 North Main Street,Marshallville,OH,44645,40.901119,-81.733849
+942fc742-9c70-48ad-ad7d-9c98877231f0,Xenia Post Office,Post Office,189 East Main Street,Xenia,OH,45385,39.684967,-83.926003
+97dcf156-06f0-42e5-8059-a2516c891aab,New Middletown Post Office,Post Office,10399 Main Street,New Middletown,OH,44442,40.967369,-80.561966
+9b144f4d-291d-4a4a-b26f-07e4cddaa3fb,Symmes Post Office,Post Office,9370 Fields Ertel Road,Cincinnati,OH,45249,39.291859,-84.302246
+a0042f68-ac92-4d00-be8e-9e0a57d22277,Colton Post Office,Post Office,637 Henry Street,Colton,OH,43510,41.465126,-83.953491
+a120f0bc-148a-4f90-b5c7-cffd98da500d,Cedarville Post Office,Post Office,102 North Main Street,Cedarville,OH,45314,39.742817,-83.807228
+a5db07bd-3aad-48ea-87a1-e553126cc3a1,Oceola Post Office,Post Office,3910 Marion Melmore Road,Oceola,OH,44860,40.845203,-83.09359
+aa1fb5d0-41a4-4d12-bedd-1149ee51c2c6,Shauck Village Post Office,Post Office,7500 State Highway 314,Shauck,OH,43349,40.62056,-82.662903
+ad568f28-45e3-44f6-a0b6-220123bd996e,Sinking Spring Post Office,Post Office,103 South Main Street,Sinking Spring,OH,45172,39.072578,-83.38694
+b1c9b233-9975-44e4-92b7-996fc3ecf48e,Rawson Post Office,Post Office,101 South Main Street,Rawson,OH,45881,40.956642,-83.784927
+b623eaad-8478-4b43-9e3c-884f506ef8cd,LaGrange Post Office,Post Office,112 Public Square,LaGrange,OH,44050,41.237459,-82.119288
+b81bd416-d69c-46b0-88e4-a31cc54d2ef7,North Olmsted Post Office,Post Office,28475 Lorain Road,North Olmsted,OH,44070,41.409069,-81.936775
+bcaf6f2a-31f3-4c9f-badd-e8c48a82ed73,Apple Creek Post Office,Post Office,33 Maple Street,Apple Creek,OH,44606,40.749432,-81.834606
+bf0012d1-5cfb-4ba6-bf12-aa404fd36ccc,Tontogany Post Office,Post Office,17666 Kellogg Road,Tontogany,OH,43565,41.416061,-83.740669
+c33dfc2e-d516-41e3-825c-02d0e128cdcf,Lisbon Post Office,Post Office,7983 Dickey Drive,Lisbon,OH,44432,40.785267,-80.773525
+ca9f1487-b59d-4b24-983f-14b828a3b89d,Ross Post Office,Post Office,4275 Hamilton Cleves Road,Ross,OH,45061,39.313023,-84.650078
+cfe0e6e7-d35e-422f-a83c-9210e9401e4b,Deerfield Post Office,Post Office,1365 State Highway 14,Deerfield,OH,44411,41.026078,-81.050762
+d870541c-d2b8-49f6-a83c-b86bceb07ab7,Leipsic Post Office,Post Office,321 South Belmore Street,Leipsic,OH,45856,41.097294,-83.985275
+db5cb6f3-0ac2-4bd4-b73b-3be57fbb3e76,Trotwood Post Office,Post Office,34 Beardsley Road,Dayton,OH,45426,39.798897,-84.298843
+dc95dc53-920b-4a1c-af02-b567bd1efd10,Northland Post Office,Post Office,5700 Maple Canyon Avenue,Columbus,OH,43229,40.085201,-82.959518
+df1cce42-b77e-4daf-8f16-92d020e9454c,AMC Finance Unit Post Office,Post Office,5801 Postal Road,Cleveland,OH,44181,41.401043,-81.844543
+e4197b83-c842-42b4-ba91-759f6551d4f6,Flat Rock Post Office,Post Office,15909 Jefferson Street,Flat Rock,OH,44828,41.233868,-82.859856
+e5a3564c-ae2c-4931-8e29-13bf91a169ec,Charm Post Office,Post Office,4440 State Highway 557,Charm,OH,44617,40.506641,-81.784676
+ea1f205a-5bd4-4e26-a75f-8be02d64a6cf,Public Square Post Office,Post Office,410 Superior Avenue,Cleveland,OH,44114,41.500599,-81.690998
+ebf8fabd-8446-43e8-91c9-d11374c83d15,Negley Post Office,Post Office,7560 Commerce Street,Negley,OH,44441,40.790346,-80.538511
+000f7aa6-5ba5-4bd3-b21f-65739398cac3,Muskingum Township Hall,City/Town Hall,26 Town Hall Road,Marietta,OH,45750,39.477618,-81.489859
+00fcd8c3-097f-4bee-8e57-50fef8691688,McDonald Village Hall,City/Town Hall,451 Ohio Avenue,McDonald,OH,44437,41.163675,-80.723833
+015ef53b-fa90-4878-b53c-5fe29d28e648,Columbia Township Hall,City/Town Hall,25496 Royalton Road,Columbia Station,OH,44028,41.312962,-81.9249
+02105632-b87b-408f-8ec4-685f169ccd79,Sandusky City Hall,City/Town Hall,240 Columbus Avenue,Sandusky,OH,44870,41.455683,-82.711103
+02630b65-55a2-498d-b8d9-08facf79353e,Moreland Hills Village Hall,City/Town Hall,4350 Som Center Road,Moreland Hills,OH,44022,41.436346,-81.44425
+02b74bc7-1507-4cc6-8542-0095ce3fbd65,Avon Lake City Hall,City/Town Hall,150 Avon Belden Road,Avon Lake,OH,44012,41.510483,-82.018962
+03ba74b4-57fd-4bfb-befe-f270bbe1963a,Fairlawn City Hall,City/Town Hall,3487 South Smith Road,Fairlawn,OH,44333,41.133066,-81.626378
+0486f5dd-6251-4d11-8c61-fbc0fbe44c5d,Walton Hills Village Hall,City/Town Hall,7595 Walton Road,Walton Hills,OH,44146,41.358536,-81.545126
+047993f1-ad3d-40db-9988-ca8d03a47c62,Mayfield Heights City Hall,City/Town Hall,6154 Mayfield Road,Mayfield Heights,OH,44124,41.519459,-81.457703
+0518b9e6-9c53-49d6-adda-18a80362baa3,Hambden Township Hall,City/Town Hall,13887 GAR Highway,Chardon,OH,44024,41.60575,-81.143903
+05bb6a0e-65a5-4ebe-9f4b-d8e6e7ee9809,Forest Park City Hall,City/Town Hall,1201 West Kemper Road,Forest Park,OH,45240,39.288176,-84.524669
+06855aa2-6976-4c12-9c52-5dafd2e392df,Polk Township Hall,City/Town Hall,7680 State Highway 309,Galion,OH,44833,40.739839,-82.761645
+07b2fb7a-a0b7-4ddd-a1cf-4458fc3e35e9,East Township Hall,City/Town Hall,County Road 18 and County Road 25,Mechanicstown,OH,44651,40.668734,-80.965432
+07a4ff1e-4536-4f24-a62d-e72ee103bf6a,Springfield Township Hall,City/Town Hall,20275 State Route 34,Stryker,OH,43557,41.478887,-84.432661
+08a1662d-5954-4773-b5fb-ab47b05b10de,Yorkville Municipal Building,City/Town Hall,139 Market Street,Yorkville,OH,43971,40.158535,-80.707187
+099ade11-3aa6-4d56-bf43-6eba8291c456,Tully Township Hall,City/Town Hall,6020 Lare Road,Convoy,OH,45832,40.916686,-84.746081
+0a65fe76-a416-4005-8438-dd0039ca2772,Hanover Village Hall,City/Town Hall,200 New Home Drive Northeast,Newark,OH,43055,40.080026,-82.269254
+0bffed29-0607-4090-a6cd-a9cd7e795572,Monroe City Hall,City/Town Hall,233 South Main Street,Monroe,OH,45050,39.441209,-84.362935
+0c8c3bc5-5892-423c-816c-adbfc4ba5390,Timberlake Village Hall,City/Town Hall,11 East Shore Boulevard,Timberlake,OH,44095,41.665008,-81.449406
+0c73280c-1297-4235-a129-bc87dd586fae,Canfield Municipal Building,City/Town Hall,104 Lisbon Street,Canfield,OH,44406,41.023406,-80.763882
+0d43d7d4-8d4e-43e4-9379-83feba422c53,Recovery Township Hall,City/Town Hall,2969 State Route 49,Fort Recovery,OH,45846,40.43474,-84.784865
+0d4dddb7-8fbe-4ea4-b06e-d3b88975f803,Jackson Township Hall,City/Town Hall,19981 Railroad Street,Hoytville,OH,43529,41.191668,-83.783875
+0ed40c51-5ab3-4bc1-ab51-621a55d2d693,Tod Township Hall,City/Town Hall,3043 Marion Melmore Road,Nevada,OH,44820,40.81374,-83.092434
+0f849968-3770-413a-9e49-c8bf97eb47e7,Newton Township Hall,City/Town Hall,4410 Newton-Bailey Road,Newton Falls,OH,44444,41.188327,-80.956612
+0fee53e9-6708-45b0-84a2-b7306e29f486,Garfield Heights Civic Center,City/Town Hall,5407 Turney Road,Garfield Heights,OH,44125,41.416092,-81.603601
+106556bb-f042-4355-8c39-44bcf1c055ad,Springdale Municipal Building,City/Town Hall,11700 Springfield Pike,Springdale,OH,45246,39.289128,-84.484739
+117faef3-4159-4f42-823f-0136c5b47f91,Dresden Municipal Building,City/Town Hall,904 Chestnut Street,Dresden,OH,43821,40.120004,-82.011098
+12208a60-4a62-4a92-a576-b131cf173fce,Fremont Municipal Building,City/Town Hall,323 South Front Street,Fremont,OH,43420,41.343535,-83.113261
+12363c8c-c481-42eb-bf93-78137937425c,Athens City Building,City/Town Hall,8 East Washington Street,Athens,OH,45701,39.329415,-82.100641
+12c0d060-f74b-4f66-83d1-e78fcd65fee9,Margaretta Township Hall,City/Town Hall,114 Main Street,Castalia,OH,44824,41.399779,-82.807704
+136edc99-5faa-4f0b-9179-562419c598ea,Peninsula Village Hall,City/Town Hall,1582 Main Street,Peninsula,OH,44264,41.240932,-81.547813
+13a271d3-ca23-4182-879d-d38a2417826f,Richland Township Hall,City/Town Hall,330 North College Street,Sabina,OH,45165,39.491918,-83.642277
+14684a9b-f7ce-4fc7-baa3-ae4278c6c8e9,Highland Township Hall,City/Town Hall,16011 Highland Center Road,Defiance,OH,43512,41.208863,-84.285327
+15b89f52-9a00-4db3-8563-b96f73d3460d,Centerville Municipal Building,City/Town Hall,100 West Spring Valley Road,Centerville,OH,45458,39.613263,-84.162613
+166677cb-61f7-4986-97eb-d8b4dc80a1c3,Urbancrest Village Hall,City/Town Hall,3492 1st Avenue,Urbancrest,OH,43123,39.899748,-83.085016
+173df6ba-7ed2-402f-8b4e-d468c035e64e,Independence City Hall,City/Town Hall,6800 Brecksville Road,Independence,OH,44131,41.377937,-81.64159
+18f83f41-732e-4d84-88f1-05149914f8b7,Rockford Village Hall,City/Town Hall,151 East Columbia Street,Rockford,OH,45882,40.692735,-84.645141
+1982950e-3a72-4731-8162-badc37223991,Vandalia Municipal Building,City/Town Hall,333 James E Bohanan Memorial Drive,Vandalia,OH,45377,39.893336,-84.193251
+19e445ee-cc4e-46a4-a207-b08ebba188a0,Syracuse Village Hall,City/Town Hall,2581 3rd Street,Syracuse,OH,45779,38.995329,-81.971862
+1a7a5a4f-38a1-4314-bd8c-c491a9403f27,New London Village Office,City/Town Hall,115 East Main Street,New London,OH,44851,41.08518,-82.39618
+1c08d3c4-507c-41fe-aad2-14ee8707177e,Jefferson Township Hall,City/Town Hall,2119 State Route 598,Galion,OH,44833,40.781999,-82.789059
+1cf67782-bec6-4e2a-befb-da170bcddcba,Buckeye Lake Village Hall,City/Town Hall,5192 Walnut Road Southeast,Buckeye Lake,OH,43008,39.93202,-82.482542
+1dd29e3c-0ee3-4d35-9c8c-f93ba8ac1a8e,Garrettsville Village Hall,City/Town Hall,8213 High Street,Garrettsville,OH,44231,41.286572,-81.093976
+1e6f1ed1-d7e3-4fd0-bb87-fb532513f443,Boston Heights Village Hall,City/Town Hall,45 East Boston Mills Road,Boston Heights,OH,44236,41.255166,-81.506127
+1dfc467d-7f3b-45d0-9fa9-cd71532d6f77,Stow City Hall,City/Town Hall,3760 Darrow Road,Stow,OH,44224,41.167437,-81.441381
+1ee6d8e1-8561-44ee-a2f7-ae6d09802409,Millersburg Village Hall,City/Town Hall,6 North Washington Street,Millersburg,OH,44654,40.554398,-81.918914
+1fe705ad-56a5-4794-8cfe-8f97c50b432d,Watertown Township Hall,City/Town Hall,19181 Ohio Route 339,Waterford,OH,45786,39.533279,-81.650003
+20b7ea4f-289e-4f7f-9a6f-c1fd5807819a,Middleton Township Building,City/Town Hall,21745 North Dixie Highway,Bowling Green,OH,43402,41.469186,-83.649547
+21862651-5af0-4722-af17-10c9b9157d3a,Canton City Hall,City/Town Hall,218 Cleveland Avenue Southwest,Canton,OH,44701,40.797884,-81.376563
+21a8d7b1-9c28-473c-90d0-128860046ed1,Cridersville Village Hall,City/Town Hall,110 West Main Street,Cridersville,OH,45806,40.654568,-84.144668
