@@ -47,9 +47,12 @@ real data.
 ## Try it on the sample database
 
 `samples/sample.db` holds 200 public facilities in Ohio (schools, post offices and city/town halls) from the
-USGS National Structures Dataset (see [Sample data](#sample-data)). This is the path the tests drive:
+USGS National Structures Dataset (see [Sample data](https://github.com/molluskinc/datasette-enrichments-mollusk#sample-data)). The sample files are in the
+[GitHub repository](https://github.com/molluskinc/datasette-enrichments-mollusk), not in the package, so clone it first. This is the path the tests drive:
 
 ```bash
+git clone https://github.com/molluskinc/datasette-enrichments-mollusk.git
+cd datasette-enrichments-mollusk
 export DATASETTE_SECRETS_MOLLUSK_API_KEY=mgk_live_...
 datasette samples/sample.db -m samples/metadata.json --root
 ```
@@ -74,7 +77,7 @@ the filter selects. A row page's **Enrich this row** action runs it on a single 
 
 `samples/sample-geocoded.db` shows the result without a key: the same two tables after both enrichments ran on
 them against the live Mollusk API. Open it with `datasette samples/sample-geocoded.db -m samples/metadata.json`
-(see [Sample data](#sample-data)).
+(see [Sample data](https://github.com/molluskinc/datasette-enrichments-mollusk#sample-data)).
 
 ## Permissions
 
@@ -199,14 +202,14 @@ CI runs the full test suite on every push against:
 
 ## Sample data
 
-- `samples/facilities.csv` and `samples/sample.db`: 200 public facilities in Ohio (80 schools, 70 post offices,
+- [`samples/facilities.csv`](https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/samples/facilities.csv) and [`samples/sample.db`](https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/samples/sample.db): 200 public facilities in Ohio (80 schools, 70 post offices,
   50 city/town halls) with names and addresses, from the **USGS National Structures Dataset** (The National Map),
   a U.S. Government work in the public domain, fetched **2026-12-20** from
-  https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer by `samples/fetch_facilities.py`.
-  `sample.db` is built by `samples/build_sample_db.py` and has two tables: `facilities` (addresses, no
+  https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer by [`samples/fetch_facilities.py`](https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/samples/fetch_facilities.py).
+  `sample.db` is built by [`samples/build_sample_db.py`](https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/samples/build_sample_db.py) and has two tables: `facilities` (addresses, no
   coordinates) and `facility_points` (the USGS points of the same facilities, coordinates only, for reverse
   geocoding).
-- `samples/sample-geocoded.db`: real Mollusk Geocoder results. This plugin (0.1.0) ran both enrichments on a copy
+- [`samples/sample-geocoded.db`](https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/samples/sample-geocoded.db): real Mollusk Geocoder results. This plugin (0.1.0) ran both enrichments on a copy
   of `sample.db` through Datasette against the live Mollusk API on **2026-12-20** (Mollusk data release
   `2026m13f`), with the parcel id column turned on for geocoding. Nothing in it was edited by hand. The input is
   the USGS public-domain data above.
@@ -233,8 +236,8 @@ Datasette's own routes on a temporary SQLite database and wait for them to finis
 The official `mollusk` Python client is synchronous, so the plugin calls the two bulk endpoints with `httpx`'s
 async client directly, following https://geocoder.mollusk.io/openapi.yaml.
 
-Releasing: [RELEASING.md](RELEASING.md).
+Releasing: [RELEASING.md](https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/RELEASING.md).
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Use of the Mollusk Geocoder service and its data is under its terms of service.
+MIT. See [LICENSE](https://github.com/molluskinc/datasette-enrichments-mollusk/blob/main/LICENSE). Use of the Mollusk Geocoder service and its data is under its terms of service.

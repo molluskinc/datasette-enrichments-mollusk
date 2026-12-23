@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-23)
+
+- README only, for the PyPI page: links to repository files are absolute GitHub URLs, and "Try it on the sample
+  database" starts with a `git clone`, since the sample files are not in the package.
+- Python 3.14 classifier added (CI already tests 3.14).
+
 ## 0.1.0 (2026-12-20)
 
 - First release: forward (`mollusk-geocode`) and reverse (`mollusk-reverse-geocode`) enrichments.
