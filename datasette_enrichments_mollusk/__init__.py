@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import json
 import math
+import re
 import sqlite3
 from collections import OrderedDict
 from datetime import datetime, timezone
@@ -117,6 +118,10 @@ def _coordinate(value: Any, limit: float) -> Optional[float]:
     if not math.isfinite(number) or abs(number) > limit:
         return None
     return number
+
+
+# The H3 cell (v4, resolution 15) of an answer's point, as the API gives it.
+_H3_CELL = re.compile(r"[0-9a-f]{15}")
 
 
 def _usable_point(answer: Dict[str, Any]) -> Optional[Tuple[float, float]]:
@@ -551,6 +556,8 @@ class MolluskGeocodeEnrichment(_MolluskEnrichment):
         ("geocoded_at_column", "Geocoded-at column", "mollusk_geocoded_at", "TEXT", False),
         ("parcel_column", "Parcel id column (optional)", "mollusk_parcel_id", "TEXT", True),
         ("candidates_column", "Candidate ids column (optional)", "mollusk_candidate_ids", "TEXT", True),
+        # New outputs go last: earlier ones keep their places.
+        ("h3_column", "H3 cell column (optional)", "mollusk_h3", "TEXT", True),
     )
     status_key = "status_column"
     time_key = "geocoded_at_column"
@@ -651,6 +658,9 @@ class MolluskGeocodeEnrichment(_MolluskEnrichment):
             parcel = answer.get("mollusk_parcel_id")
             if isinstance(parcel, str) and parcel:
                 values["parcel_column"] = parcel
+            h3 = answer.get("h3")
+            if isinstance(h3, str) and _H3_CELL.fullmatch(h3):
+                values["h3_column"] = h3
         elif status == AMBIGUOUS:
             candidates = answer.get("candidates")
             if isinstance(candidates, list):

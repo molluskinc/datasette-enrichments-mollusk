@@ -149,6 +149,7 @@ class MockMollusk:
             "county_fips": "39049",
             "parcel_id": "39049.010-000001",
             "mollusk_parcel_id": "mp_mock_" + hashlib.sha256(text.encode()).hexdigest()[:8],
+            "h3": _fake_h3(text),
             "address": {"formatted": text.upper() + " (MOCK)"},
             "corrections": [],
         }
@@ -168,6 +169,7 @@ class MockMollusk:
             "lon": lon,
             "confidence": 0.8,
             "distance_m": 12.5,
+            "h3": _fake_h3(f"{lat},{lon}"),
             "county_fips": "39049",
             "address": {
                 "house_number": "10",
@@ -183,6 +185,11 @@ class MockMollusk:
             answer["parcel_id"] = "39023.mock"
             answer["mollusk_parcel_id"] = "mp_mock_parcel"
         return answer
+
+
+def _fake_h3(text: str) -> str:
+    """A stand-in H3 cell: 15 lower-case hex digits, as the API gives (not the real cell of the point)."""
+    return "8f" + hashlib.sha256(text.encode()).hexdigest()[:13]
 
 
 def rate_limited(retry_after: str = "1") -> httpx.Response:

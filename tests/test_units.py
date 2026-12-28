@@ -109,6 +109,29 @@ def test_forward_values_never_zero_zero():
     assert status == MATCHED
     assert values["latitude_column"] == 30.27
     assert values["precision_column"] == "zip"
+    assert "h3_column" not in values  # the answer had no h3
+
+
+def test_forward_h3():
+    answer = {"code": "OK", "accuracy": "rooftop", "lat": 30.000203, "lon": -139.998951, "h3": "8f364267116ab74"}
+    assert FWD.values_for(answer, {})[1]["h3_column"] == "8f364267116ab74"
+    # Not in the documented form: not written.
+    assert "h3_column" not in FWD.values_for(dict(answer, h3="8F364267116AB74"), {})[1]
+    assert "h3_column" not in FWD.values_for(dict(answer, h3=123), {})[1]
+    # Opt-in like the parcel column, and the last output: earlier outputs keep their places.
+    keys = [o[0] for o in FWD.outputs]
+    assert keys[-1] == "h3_column" and FWD.outputs[-1][3:] == ("TEXT", True)
+    assert keys[:-1] == [
+        "latitude_column",
+        "longitude_column",
+        "status_column",
+        "precision_column",
+        "normalized_column",
+        "geocoded_at_column",
+        "parcel_column",
+        "candidates_column",
+    ]
+    assert FWD.output_columns({})[-1][0] != "mollusk_h3"  # not added unless named
 
 
 def test_unknown_code_is_error():

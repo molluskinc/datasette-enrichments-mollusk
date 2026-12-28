@@ -208,6 +208,7 @@ def forward_form(**overrides):
         "geocoded_at_column": "mollusk_geocoded_at",
         "parcel_column": "",
         "candidates_column": "",
+        "h3_column": "",
         "overwrite": "skip",
         "max_rows": "",
         "confirm_send": "y",

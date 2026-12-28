@@ -1,6 +1,7 @@
 """Forward geocoding through Datasette: the config form, a real job and the rows it writes. Mocked HTTP only."""
 
 import os
+import re
 import sqlite3
 
 import httpx
@@ -90,7 +91,9 @@ async def test_single_address_outcomes(datasette, mock_api, api_key):
         datasette,
         "places",
         SLUG,
-        forward_form(candidates_column="mollusk_candidate_ids", parcel_column="mollusk_parcel_id"),
+        forward_form(
+            candidates_column="mollusk_candidate_ids", parcel_column="mollusk_parcel_id", h3_column="mollusk_h3"
+        ),
     )
     assert job["status"] == "finished"
     assert job["done_count"] == 8
@@ -100,6 +103,8 @@ async def test_single_address_outcomes(datasette, mock_api, api_key):
     assert rows[1]["mollusk_precision"] == "rooftop"
     assert rows[1]["mollusk_normalized_address"].endswith("(MOCK)")
     assert rows[1]["mollusk_parcel_id"].startswith("mp_mock_")
+    assert re.fullmatch(r"[0-9a-f]{15}", rows[1]["mollusk_h3"])
+    assert rows[5]["mollusk_h3"] is None and rows[6]["mollusk_h3"] is None
     assert rows[1]["mollusk_geocoded_at"].endswith("Z")
     assert (rows[2]["latitude"], rows[2]["longitude"]) == (rows[1]["latitude"], rows[1]["longitude"])
     for i in (3, 4):
@@ -120,7 +125,9 @@ async def test_single_address_outcomes(datasette, mock_api, api_key):
     assert len({s["id"] for s in sent}) == 5
     # Column types.
     types = {r["name"]: r["type"] for r in sql(datasette, "select * from pragma_table_info('places')")}
-    assert types["latitude"] == "REAL" and types["mollusk_status"] == "TEXT"
+    assert types["latitude"] == "REAL" and types["mollusk_status"] == "TEXT" and types["mollusk_h3"] == "TEXT"
+    # A new output column is added after the others.
+    assert list(types)[-1] == "mollusk_h3"
 
 
 @pytest.mark.asyncio

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Mollusk geocoding: new optional output "H3 cell column" (blank by default, as the parcel column), the last
+  output: the H3 cell (resolution 15) of the point, 15 lower-case hex digits, for matched rows.
+
 ## 0.1.1 (2026-12-23)
 
 - README only, for the PyPI page: links to repository files are absolute GitHub URLs, and "Try it on the sample
