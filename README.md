@@ -117,6 +117,7 @@ counter as its id), and no other table. Calls go over HTTPS to `geocoder.mollusk
 | Geocoded-at column | `mollusk_geocoded_at` | `TEXT`: UTC time of the answer, `2026-12-20T10:00:00Z` |
 | Parcel id column (optional) | blank (off) | Enter a name (such as `mollusk_parcel_id`) to store Mollusk's parcel id when an answer has one, `NULL` otherwise. |
 | Candidate ids column (optional) | blank (off) | Enter a name (such as `mollusk_candidate_ids`) to store, for `ambiguous` rows, the candidates' ids as a JSON list. |
+| H3 cell column (optional) | blank (off) | Enter a name (such as `mollusk_h3`) to store the H3 cell (resolution 15) of the point, 15 lower-case hex digits, for `matched` rows; `NULL` otherwise. |
 | Rows already processed | skip rows that already have coordinates | Or skip every row that already has a status (failures are not retried), or process every row again and overwrite. |
 | Maximum addresses to send | no limit | Stops the job (as cancelled) once this many addresses have been sent in this run. The form shows the table's row count as an estimate. |
 | Send to Mollusk | unticked | Must be ticked. |
